@@ -17,6 +17,10 @@
 				"typeProperties": {
 					"source": {
 						"type": "PostgreSqlV2Source",
+						"query": {
+							"value": "select * from dbo.hospitals",
+							"type": "Expression"
+						},
 						"queryTimeout": "02:00:00"
 					},
 					"sink": {
@@ -41,7 +45,10 @@
 				"inputs": [
 					{
 						"referenceName": "ds_PostgreSqlTable",
-						"type": "DatasetReference"
+						"type": "DatasetReference",
+						"parameters": {
+							"schema_name": "dbo"
+						}
 					}
 				],
 				"outputs": [
