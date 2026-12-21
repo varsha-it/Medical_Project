@@ -1,0 +1,16 @@
+{
+	"name": "adf-medicalgit",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "89d65d3b-435c-4c2a-8e9c-44ebc0346e1d",
+		"tenantId": "d84a1778-62a5-4076-822a-7d20221478d6"
+	}
+}
