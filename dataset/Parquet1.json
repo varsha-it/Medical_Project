@@ -18,10 +18,6 @@
 		"typeProperties": {
 			"location": {
 				"type": "AzureBlobFSLocation",
-				"fileName": {
-					"value": "@utcNow(dataset().table_name)",
-					"type": "Expression"
-				},
 				"folderPath": {
 					"value": "@dataset().folder",
 					"type": "Expression"
