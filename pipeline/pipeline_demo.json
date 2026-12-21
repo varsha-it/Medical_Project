@@ -17,10 +17,6 @@
 				"typeProperties": {
 					"source": {
 						"type": "PostgreSqlV2Source",
-						"query": {
-							"value": "select * from dbo.hospitals",
-							"type": "Expression"
-						},
 						"queryTimeout": "02:00:00"
 					},
 					"sink": {
@@ -47,18 +43,29 @@
 						"referenceName": "ds_PostgreSqlTable",
 						"type": "DatasetReference",
 						"parameters": {
-							"schema_name": "dbo"
+							"schema_name": "public",
+							"table_name": "hospitals"
 						}
 					}
 				],
 				"outputs": [
 					{
 						"referenceName": "Parquet1",
-						"type": "DatasetReference"
+						"type": "DatasetReference",
+						"parameters": {
+							"container": "landing",
+							"folder": "outputs",
+							"table_name": "hospitals"
+						}
 					}
 				]
 			}
 		],
+		"parameters": {
+			"table_name": {
+				"type": "String"
+			}
+		},
 		"annotations": []
 	}
 }
